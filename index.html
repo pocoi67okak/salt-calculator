@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salt Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="calculator-card">
+        <div class="header">
+            <div class="logo-icon">🧂</div>
+            <h1>Калькулятор соли</h1>
+            <p class="subtitle">«Байкалочка» — 30 ₽ за пачку</p>
+        </div>
+
+        <div class="input-group">
+            <label for="packs">Количество пачек</label>
+            <div class="input-wrapper">
+                <input type="number" id="packs" placeholder="0" min="0" step="any">
+                <span class="unit">шт</span>
+            </div>
+        </div>
+
+        <div class="exchange-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 21l6-6M9 8l-5 5-4-4M9 21l-5-5-4 4"/>
+                <path d="M17 21v-8a4 4 0 0 0-4-4H5"/>
+                <path d="M7 3v8a4 4 0 0 0 4 4h8"/>
+            </svg>
+        </div>
+
+        <div class="input-group">
+            <label for="rubles">Сумма в рублях</label>
+            <div class="input-wrapper">
+                <input type="number" id="rubles" placeholder="0" min="0" step="any">
+                <span class="unit">₽</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
