@@ -29,4 +29,29 @@ document.addEventListener('DOMContentLoaded', () => {
             packsInput.value = '';
         }
     });
+
+    // --- Kvass Calculator Logic ---
+    const kvassPacksInput = document.getElementById('kvass-packs');
+    const kvassRublesInput = document.getElementById('kvass-rubles');
+    const PRICE_PER_PACK_KVASS = 150;
+
+    kvassPacksInput.addEventListener('input', (e) => {
+        const packs = parseFloat(e.target.value);
+        if (!isNaN(packs) && packs >= 0) {
+            const rubles = packs * PRICE_PER_PACK_KVASS;
+            kvassRublesInput.value = formatNumber(rubles);
+        } else {
+            kvassRublesInput.value = '';
+        }
+    });
+
+    kvassRublesInput.addEventListener('input', (e) => {
+        const rubles = parseFloat(e.target.value);
+        if (!isNaN(rubles) && rubles >= 0) {
+            const packs = rubles / PRICE_PER_PACK_KVASS;
+            kvassPacksInput.value = formatNumber(packs);
+        } else {
+            kvassPacksInput.value = '';
+        }
+    });
 });
